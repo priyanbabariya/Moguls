@@ -1,0 +1,24 @@
+{
+  "name": "hardhat-project",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.18"
+  },
+  "dependencies": {
+    "@chainlink/contracts": "^1.3.0",
+    "@openzeppelin/contracts-upgradeable": "^5.2.0",
+    "@openzeppelin/hardhat-upgrades": "^3.9.0",
+    "dotenv": "^16.4.7",
+    "dotnav": "^0.0.1"
+  },
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "deploy:sepolia": "npx hardhat run scripts/deploy.js --network sepolia",
+    "verify:sepolia": "npx hardhat verify --network sepolia",
+    "deploy:baseSepolia": "npx hardhat run scripts/deploy.js --network baseSepolia",
+    "verify:baseSepolia": "npx hardhat verify --network baseSepolia",
+    "upgrade:moguls" : "npx hardhat run scripts/upgrade_Moguls.js --network baseSepolia",
+    "upgrade:contest" : "npx hardhat run scripts/upgrade_Contest.js --network baseSepolia",
+    "test": "npx hardhat test"
+  }
+}
